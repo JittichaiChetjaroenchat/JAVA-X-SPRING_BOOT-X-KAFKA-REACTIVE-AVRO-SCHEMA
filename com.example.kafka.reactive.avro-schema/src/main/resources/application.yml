@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: ReactiveKafka
+
+server:
+  port: 5555
+
+app:
+  kafka:
+    bootstrap-servers: localhost:9092
+    schema-registry-url: http://localhost:8081
+    consumer:
+        group-id: reactive-group
+        auto-offset-reset: earliest
+    topics:
+      notification-requests: "notification.requests"
